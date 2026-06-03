@@ -341,20 +341,15 @@ JS TABLE OF CONTENTS
 	/*===========================================
 	=         Secure Ajax Contact Form         =
 	=============================================*/
-
 	function ajaxForm() {
 
-		const forms = document.querySelectorAll(
-			".contact_form"
-		);
-
+		const forms = document.querySelectorAll(".contact_form");
 
 		forms.forEach(form => {
 
 			form.addEventListener("submit", async (ev) => {
 
 				ev.preventDefault();
-
 
 				const submitButton =
 					form.querySelector('button[type="submit"]');
@@ -371,32 +366,28 @@ JS TABLE OF CONTENTS
 
 				// BUTTON LOADING
 				btnTitle.textContent = loadingText;
-
 				submitButton.disabled = true;
 
 
 				try {
 
 					// ==========================
-					// GET TURNSTILE TOKEN
+					// HCAPTCHA VALIDATION
 					// ==========================
 
-					const turnstileToken =
-						document.querySelector(
-							'[name="cf-turnstile-response"]'
+					const hCaptcha =
+						form.querySelector(
+							'textarea[name="h-captcha-response"]'
 						).value;
 
-
-					// CAPTCHA REQUIRED
-					if (!turnstileToken) {
+					if (!hCaptcha) {
 
 						showPopup(
 							'error',
-							'Please verify captcha'
+							'Please complete captcha'
 						);
 
 						resetButton();
-
 						return;
 					}
 
@@ -404,50 +395,8 @@ JS TABLE OF CONTENTS
 					// ==========================
 					// FORM DATA
 					// ==========================
-					const formData = {
 
-						site_key:
-							"inno31052026",
-
-
-						name:
-							document.getElementById(
-								"fullName"
-							).value,
-
-
-						email:
-							document.getElementById(
-								"userEmail"
-							).value,
-
-
-						phone:
-							document.getElementById(
-								"phone"
-							).value,
-
-
-						message:
-							document.getElementById(
-								"msg"
-							).value,
-
-
-						website:
-							document.getElementById(
-								"website"
-							).value,
-
-
-						timestamp:
-							Date.now(),
-
-
-						cf_turnstile_response:
-							turnstileToken
-					};
-
+					const formData = new FormData(form);
 
 
 					// ==========================
@@ -455,74 +404,53 @@ JS TABLE OF CONTENTS
 					// ==========================
 
 					const response = await fetch(
-
-						form.action,
-
+						"https://api.web3forms.com/submit",
 						{
-
 							method: "POST",
-
-							headers: {
-
-								"Content-Type":
-									"application/json",
-
-								"X-Requested-With":
-									"XMLHttpRequest"
-							},
-
-							body: JSON.stringify(formData)
+							body: formData
 						}
 					);
 
 
-					const result =
-						await response.json();
+					const result = await response.json();
 
 
 					// ==========================
 					// SUCCESS
 					// ==========================
 
-					if (result.status) {
+					if (result.success) {
 
 						form.reset();
 
-						if (window.turnstile) {
-
-							turnstile.reset();
+						// RESET CAPTCHA
+						if (window.hcaptcha) {
+							hcaptcha.reset();
 						}
 
 						showPopup(
-
 							'success',
-
 							result.message ||
-							'Message Sent Successfully'
+							'Message sent successfully'
 						);
 
 					} else {
 
-						showPopup(
-
-							'error',
-
-							result.message ||
-							'Something went wrong'
-						);
+						// showPopup(
+						// 	'error',
+						// 	result.message ||
+						// 	'Something went wrong'
+						// );
 					}
-
 
 				} catch (error) {
 
-					console.error(error);
+					// console.error(error);
 
-					showPopup(
-
-						'error',
-
-						'Network Error. Please try again.'
-					);
+					// showPopup(
+					// 	'error',
+					// 	'Network Error. Please try again.'
+					// );
 
 				} finally {
 
@@ -559,32 +487,27 @@ JS TABLE OF CONTENTS
 			const popup =
 				document.createElement('div');
 
-
 			popup.className =
 				`popup-status ${status}`;
 
-
 			popup.innerHTML = `
 
-            <i class="far fa-${status === 'success'
+		<i class="far fa-${status === 'success'
 					? 'check-circle'
 					: 'times-circle'
 				}"></i>
 
-            ${message}
-        `;
-
+		${message}
+		`;
 
 			document.body.appendChild(popup);
 
-
 			setTimeout(() => {
-
 				popup.remove();
-
 			}, 3000);
 		}
 	}
+
 
 	// INIT
 	ajaxForm();
