@@ -1,63 +1,4 @@
     <!--==============================
-        Contact Section Three
-    ==============================-->
-    <section class="tv-contact-section style-3 position-relative z-1 mx-20 ml-mx-0">
-        <div class="container">
-            <div class="row gx-0 contact-wrapper align-items-stretch">
-                <div class="col-lg-6">
-                    <div class="contact-left-thumb data-item-hover">
-                        <figure class="data-img-hover" data-style="01" data-intensity="0.2" data-speedin="1" data-speedout="1">
-                            <img src="assets/images/custom/contact.png" alt="">
-                        </figure>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="contact-right-content">
-                        <div class="title-wrap">
-                            <div class="sub-title-2 text-theme"><i class="fa-solid fa-circle-check"></i>Get in Touch</div>
-                            <h2 class="sec-title">Let’s Build Smarter <br> Solutions Together</h2>
-                        </div>
-                        <div class="contact-form style-3 lg-mr-30 md-mr-0">
-                            <form id="contact_form" class="contact_form" action="https://formspree.io/f/mzbnjrnb" method="post">
-                                <div class="form-grid">
-                                    <div class="form-group">
-                                        <input type="text" id="fullName" name="name" placeholder="Your Name" required autocomplete="on">
-                                    </div>
-                                    <div class="form-group">
-                                        <input type="email" id="userEmail" name="email" placeholder="E-Mail Address" required autocomplete="on">
-                                    </div>
-                                </div>
-
-                                <div class="form-grid">
-                                    <div class="form-group">
-                                        <select class="custom-select" id="service" name="service" autocomplete="off">
-                                            <option value="" disabled selected>Select Service</option>
-                                            <option value="it-infrastructure">IT Infrastructure Solutions</option>
-                                            <option value="office-automation">Office Automation</option>
-                                            <option value="security">Security & Surveillance</option>
-                                            <option value="digital">Digital Transformation</option>
-                                            <option value="manpower">Manpower Services</option>
-                                        </select>
-                                    </div>
-                                </div>
-
-                                <div class="form-group">
-                                    <textarea id="msg" name="msg" placeholder="Write Your Message" required></textarea>
-                                </div>
-
-                                <button type="submit" class="theme-btn" data-loading-text="Please wait...">
-                                    <span class="btn-title mr-10">Send Message</span>
-                                    <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!--==============================
         Footer Section
     ==============================-->
     <footer class="footer-section z-1 br-30 xxl-br-0 pt-75 bg-dark position-relative mx-30 mb-30 xxl-m-0 overflow-hidden">
@@ -158,7 +99,7 @@
                     <div class="col-md-12 text-center">
                         <div class="copyright wow fadeInUp" data-wow-delay=".3s">
                             <p class="mb-0">
-                                Copyright &copy; 2025 Innoedgeinfratech by
+                                Copyright &copy; 2026 Innoedgeinfratech by
                                 <a class="text-theme" href="http://veloya.in" target="_blank" rel="noopener noreferrer">
                                     Veloya
                                 </a>.
