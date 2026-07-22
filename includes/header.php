@@ -47,8 +47,8 @@
                                         </li>
 
                                         <li>
-                                            <a href="interactive-teaching-learning-panels.html">
-                                                Interactive Teaching & Learning Panels
+                                            <a href="digital-evaluation.html">
+                                                Digital Evaluation
                                             </a>
                                         </li>
 
