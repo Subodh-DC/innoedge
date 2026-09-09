@@ -64,7 +64,7 @@
                                 <li><a href="#">Office Automation</a></li>
                                 <li><a href="#">Security & Surveillance</a></li>
                                 <li><a href="#">Digital Transformation</a></li>
-                                <li><a href="#">Manpower Services</a></li>
+                                <li><a href="#">IT Rental Services</a></li>
                             </ul>
 
                         </div>

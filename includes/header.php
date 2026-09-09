@@ -24,7 +24,8 @@
                                     <ul class="sub-menu">
                                         <li>
                                             <a href="it-infrastructure-solutions.html">
-                                                IT Infrastructure Solutions
+                                                IT Infrastructure &
+Security Solutions
                                             </a>
                                         </li>
 
@@ -36,7 +37,7 @@
 
                                         <li>
                                             <a href="security-surveillance-systems.html">
-                                                Security & Surveillance Systems
+                                                IT Rental Services
                                             </a>
                                         </li>
 
@@ -54,7 +55,7 @@
 
                                         <li>
                                             <a href="manpower-it-rental-services.html">
-                                                Manpower & IT Rental Services
+                                                manpower-services.html
                                             </a>
                                         </li>
                                     </ul>

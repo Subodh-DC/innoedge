@@ -1,55 +1,55 @@
 <div class="sidebar-widget service-sidebar-single">
 
-    <!-- Service Categories -->
-    <div class="widget-box category-list">
-        <h4 class="sidebar-title">Our Services</h4>
+                        <!-- Service Categories -->
+                        <div class="widget-box category-list">
+                            <h4 class="sidebar-title">Our Services</h4>
 
-        <div class="sidebar-service-list">
-            <ul>
-                <li>
-                    <a href="it-infrastructure-solutions.html">
-                        IT Infrastructure Solutions
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </li>
+                            <div class="sidebar-service-list">
+                                <ul>
+                                    <li>
+                                        <a href="it-infrastructure-security-solutions.html">
+                                            IT Infrastructure & Security Solutions
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </li>
 
-                <li>
-                    <a href="office-automation-solutions.html">
-                        Office Automation Solutions
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </li>
+                                    <li>
+                                        <a href="office-automation-solutions.html">
+                                            Office Automation Solutions
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </li>
 
-                <li>
-                    <a href="security-surveillance-systems.html">
-                        Security & Surveillance Systems
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </li>
+                                    <li>
+                                        <a href="digital-transformation-services.html">
+                                            Digital Transformation Services
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </li>
 
-                <li>
-                    <a href="digital-transformation-services.html">
-                        Digital Transformation Services
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </li>
+                                    <li>
+                                        <a href="digital-evaluation.html">
+                                            Digital Evaluation
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </li>
 
-                <li>
-                    <a href="digital-evaluation.html">
-                        Digital Evaluation
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </li>
+                                    <li>
+                                        <a href="manpower-services.html">
+                                            Manpower Services
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </li>
 
-                <li>
-                    <a href="manpower-it-rental-services.html">
-                        Manpower & IT Rental Services
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                </li>
-            </ul>
-        </div>
-    </div>
+                                    <li>
+                                        <a href="it-rental-services.html">
+                                            Manpower Services
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
 
     <!-- Contact Box -->
     <div class="widget-box service-details-help bg-dark">
